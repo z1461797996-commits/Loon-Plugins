@@ -1,0 +1,21 @@
+#!name=ChatGPT 分流
+#!desc=个人分流规则。请保留在原有去广告插件之后。
+
+[Rule]
+DOMAIN-SUFFIX,chatgpt.com,PROXY
+DOMAIN-SUFFIX,openai.com,PROXY
+DOMAIN-SUFFIX,chat.com,PROXY
+DOMAIN-SUFFIX,oaistatic.com,PROXY
+DOMAIN-SUFFIX,oaiusercontent.com,PROXY
+DOMAIN-SUFFIX,oaistatsig.com,PROXY
+DOMAIN-SUFFIX,chatgpt.livekit.cloud,PROXY
+DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net,PROXY
+DOMAIN,auth0.openai.com,PROXY
+DOMAIN,auth0.openai.com.cdn.cloudflare.net,PROXY
+DOMAIN,openai-api.arkoselabs.com,PROXY
+DOMAIN,openaiapi-site.azureedge.net,PROXY
+DOMAIN,openaiassets.blob.core.windows.net,PROXY
+DOMAIN,openaicom.imgix.net,PROXY
+DOMAIN,openaicomproductionae4b.blob.core.windows.net,PROXY
+DOMAIN,production-openaicom-storage.azureedge.net,PROXY
+DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,PROXY
